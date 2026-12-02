@@ -1,0 +1,26 @@
+---
+import {getCollection} from "astro:content"
+
+const maps = await getCollection("maps")
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Google My Maps</title>
+  </head>
+  <body>
+    <h1>Google My Maps</h1>
+    <ul>
+      {
+        maps.map(({data}) => (
+          <li>
+            {data.name}: {data.layers.length} layers,{" "}
+            {data.layers.reduce((count, {points}) => count + points.length, 0)}{" "}
+            points
+          </li>
+        ))
+      }
+    </ul>
+  </body>
+</html>
