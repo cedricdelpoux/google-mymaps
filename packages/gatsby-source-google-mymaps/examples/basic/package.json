@@ -1,0 +1,28 @@
+{
+  "name": "gatsby-source-google-mymaps-example",
+  "private": true,
+  "scripts": {
+    "build": "NODE_OPTIONS=--no-deprecation gatsby build",
+    "clean": "gatsby clean",
+    "dev": "NODE_OPTIONS=--no-deprecation gatsby develop -p 8116",
+    "start": "NODE_OPTIONS=--no-deprecation gatsby develop -p 8116",
+    "serve": "NODE_OPTIONS=--no-deprecation gatsby serve -p 8116"
+  },
+  "dependencies": {
+    "gatsby": "^5.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "allowScripts": {
+    "sharp": false,
+    "lmdb": false,
+    "@parcel/watcher": false,
+    "core-js": false,
+    "core-js-pure": false,
+    "es5-ext": false,
+    "gatsby": false,
+    "gatsby-cli": false,
+    "msgpackr-extract": false,
+    "fsevents": false
+  }
+}
