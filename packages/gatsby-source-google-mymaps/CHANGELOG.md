@@ -1,3 +1,9 @@
+## 2.0.0
+
+### Major Changes
+
+- 5417efb: Download the maps with `google-mymaps`. The options, the `GoogleMyMaps` node and its fields do not change. The `request` dependency is gone, and Node.js 22.12 or later is required.
+
 # 1.0.0
 
 -   Added: make it **Gatsby v4** compatible
