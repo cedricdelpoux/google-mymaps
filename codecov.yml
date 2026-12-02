@@ -1,0 +1,28 @@
+coverage:
+  status:
+    project:
+      default:
+        informational: true
+    patch:
+      default:
+        informational: true
+
+comment:
+  layout: "condensed_header, flags"
+
+flag_management:
+  default_rules:
+    carryforward: true
+  individual_flags:
+    - name: astro-loader-google-mymaps
+      paths:
+        - packages/astro-loader-google-mymaps/
+    - name: gatsby-source-google-mymaps
+      paths:
+        - packages/gatsby-source-google-mymaps/
+    - name: google-mymaps
+      paths:
+        - packages/google-mymaps/
+    - name: next-google-mymaps
+      paths:
+        - packages/next-google-mymaps/
