@@ -1,14 +1,40 @@
 {
   "name": "gatsby-source-google-mymaps",
   "version": "1.0.0",
-  "description": "Gatsby plugin to use Google MyMaps as a data source",
-  "repository": "https://github.com/cedricdelpoux/gatsby-source-google-mymaps",
+  "description": "Gatsby plugin to use Google My Maps as a data source",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cedricdelpoux/google-mymaps.git",
+    "directory": "packages/gatsby-source-google-mymaps"
+  },
+  "homepage": "https://github.com/cedricdelpoux/google-mymaps/tree/main/packages/gatsby-source-google-mymaps#readme",
+  "bugs": {
+    "url": "https://github.com/cedricdelpoux/google-mymaps/issues"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/cedricdelpoux"
+    },
+    {
+      "type": "ko-fi",
+      "url": "https://ko-fi.com/cedricdelpoux"
+    },
+    {
+      "type": "thanks.dev",
+      "url": "https://thanks.dev/u/gh/cedricdelpoux"
+    },
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/cedricdelpoux"
+    }
+  ],
   "author": {
     "name": "Cédric Delpoux",
-    "email": "cedric.delpoux@gmail.com"
+    "email": "cedric.delpoux@gmail.com",
+    "url": "https://cedricdelpoux.fr/en"
   },
   "license": "MIT",
-  "private": false,
   "keywords": [
     "gatsby",
     "gatsby-plugin",
@@ -20,27 +46,26 @@
     "maps"
   ],
   "main": "index.js",
+  "engines": {
+    "node": ">=22.12"
+  },
   "files": [
-    "gatsby-node.js"
+    "gatsby-node.js",
+    "utils"
   ],
   "dependencies": {
-    "fast-xml-parser": "^3.21.1",
-    "request": "^2.88.2"
+    "google-mymaps": "^1.0.0"
   },
   "devDependencies": {
-    "eslint": "^8.2.0",
-    "eslint-config-prettier": "^8.3.0",
-    "husky": "^4.3.0",
-    "jest": "^27.3.1",
-    "lint-staged": "^11.2.6",
-    "prettier": "2.4.1",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "peerDependencies": {
-    "gatsby": "^3.0.0 || ^4.0.0"
+    "gatsby": ">=3.0.0"
   },
   "scripts": {
-    "lint": "eslint gatsby-node.js"
+    "lint": "eslint .",
+    "test": "vitest run --coverage",
+    "prepublishOnly": "npm run lint && npm test"
   }
 }
