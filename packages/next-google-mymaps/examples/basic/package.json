@@ -1,0 +1,16 @@
+{
+  "name": "next-google-mymaps-basic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 8118",
+    "build": "next build",
+    "start": "next start -p 8118"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "next-google-mymaps": "file:../..",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
