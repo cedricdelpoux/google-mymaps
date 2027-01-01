@@ -64,7 +64,7 @@
     "node": ">=22.12"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.2"
   },
   "scripts": {
     "build": "tsc",
